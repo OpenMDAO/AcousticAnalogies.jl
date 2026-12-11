@@ -2,7 +2,7 @@
     adv_time(se::AbstractCompactSourceElement, obs::AbstractAcousticObserver)
 
 Calculate the time an acoustic wave emmited by source `se` at time `se.τ` is
-recieved by observer `obs`.
+received by observer `obs`.
 """
 adv_time(se::AbstractCompactSourceElement, obs::AbstractAcousticObserver)
 
